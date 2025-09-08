@@ -72,7 +72,7 @@ img {
 
 .contact-button:hover {
 	background-color: #1c5022;
-	box-shadow: 0 4px 16px rgba(28, 80, 34, 0.2);
+	box-shadow: 0 4px 20px rgba(28, 80, 34, 0.2);
 }
 
 .card:hover {
