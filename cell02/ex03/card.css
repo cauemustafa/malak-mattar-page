@@ -10,24 +10,25 @@ body {
 
 img {
 	height: 6dvh;
-	padding: 2dvw;
+	padding: 0.7dvw;
 }
 
 .card {
 	background-color: #fff;
 	border-radius: 8px;
 	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-	padding: 20px;
-	width: 300px;
+	padding: 2dvh 1dvw;
+	width: auto;
 	text-align: center;
 }
 
 .card-title {
-	margin-top: 0;
+	margin-top: 1dvh;
+	padding: 0 0.5dvw;
 }
 
 .profile {
-	margin-bottom: 20px;
+	margin-bottom: 2dvh;
 }
 
 .profile-picture {
@@ -49,8 +50,8 @@ img {
 .socials {
 	display: flex;
 	justify-content: center;
-	gap: 10px;
-	margin-bottom: 20vh;
+	gap: 1dvw;
+	margin: 2vh 0;
 }
 
 .socials a {
@@ -58,15 +59,16 @@ img {
 }
 
 .contact-button {
-	background-color: #007bff;
-	color: black;
+	background-color: #000407;
+	color: white;
 	border: none;
 	border-radius: 5px;
-	padding: 10px 20px;
+	padding: 2dvh 3dvw;
 	cursor: pointer;
-	font-size: 16px;
+	font-size: 2.5dvh;
 }
 
 .contact-button:hover {
-	background-color: #0056b3;
+	background-color: #1c5022;
+	transition: background-color 0.3s;
 }
