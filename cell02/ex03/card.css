@@ -14,12 +14,13 @@ img {
 }
 
 .card {
-	background-color: #fff;
+	background: linear-gradient(135deg, #cdcdcd 20%, #f8f8f8 60%);
 	border-radius: 8px;
 	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 	padding: 2dvh 1dvw;
 	width: auto;
 	text-align: center;
+	transition: transform 0.3s;
 }
 
 .card-title {
@@ -66,9 +67,22 @@ img {
 	padding: 2dvh 3dvw;
 	cursor: pointer;
 	font-size: 2.5dvh;
+	transition: background-color 0.3s;
 }
 
 .contact-button:hover {
 	background-color: #1c5022;
-	transition: background-color 0.3s;
+	box-shadow: 0 4px 16px rgba(28, 80, 34, 0.2);
+}
+
+.card:hover {
+	transform: scale(1.01);
+}
+
+.social-icon {
+	transition: transform 0.3s;
+}
+
+.social-icon:hover {
+	transform: scale(1.1);
 }
